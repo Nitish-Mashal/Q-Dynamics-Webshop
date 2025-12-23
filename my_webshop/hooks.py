@@ -5,6 +5,17 @@ app_description = "Webshop custom app to design website home page"
 app_email = "nitish.m@quantumberg.com"
 app_license = "mit"
 
+
+website_navbar_template = "my_webshop/www/navbar.html"
+
+website_css = [
+    "/assets/my_custom_app/css/custom_navbar.css"
+]
+
+# website_redirects = [
+#     {"source": "/", "target": "/my_webshop"}
+# ]
+
 # Apps
 # ------------------
 
